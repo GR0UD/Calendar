@@ -1,0 +1,179 @@
+@use "../utils/variables" as *;
+
+// Wabi-sabi: simplicity, natural imperfection, quietude
+.calendar-info {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 3rem 2rem;
+  color: var(--foreground);
+  line-height: 1.8;
+
+  .info-content {
+    .info-header {
+      text-align: center;
+      margin-bottom: 4rem;
+
+      h1 {
+        font-size: 2rem;
+        font-weight: 300;
+        letter-spacing: 0.3em;
+        margin-bottom: 0.5rem;
+        color: var(--foreground);
+      }
+
+      .subtitle {
+        font-size: 0.875rem;
+        color: var(--muted-color);
+        letter-spacing: 0.1em;
+        text-transform: lowercase;
+      }
+    }
+
+    section {
+      margin-bottom: 3rem;
+
+      h2 {
+        font-size: 0.75rem;
+        font-weight: 400;
+        text-transform: uppercase;
+        letter-spacing: 0.2em;
+        color: var(--muted-color);
+        margin-bottom: 1.5rem;
+      }
+
+      p {
+        font-size: 1rem;
+        margin-bottom: 1rem;
+        font-weight: 300;
+      }
+    }
+
+    .intro p {
+      font-size: 1.125rem;
+      text-align: center;
+      color: var(--muted-color);
+      font-style: italic;
+    }
+
+    .the-problem {
+      .math-display {
+        margin: 2rem 0;
+
+        p {
+          font-family: "SF Mono", "Monaco", "Inconsolata", monospace;
+          font-size: 0.9rem;
+          margin-bottom: 0.75rem;
+          color: var(--muted-color);
+        }
+
+        .emphasis {
+          color: var(--foreground);
+          font-weight: 400;
+        }
+      }
+
+      .note {
+        font-style: italic;
+        color: var(--muted-color);
+      }
+    }
+
+    .the-solution {
+      .solution-points {
+        display: flex;
+        justify-content: space-between;
+        margin: 2rem 0;
+        gap: 2rem;
+
+        .point {
+          text-align: center;
+          flex: 1;
+
+          .number {
+            display: block;
+            font-size: 2.5rem;
+            font-weight: 200;
+            line-height: 1;
+            margin-bottom: 0.5rem;
+          }
+
+          .label {
+            font-size: 0.75rem;
+            color: var(--muted-color);
+            text-transform: lowercase;
+            letter-spacing: 0.05em;
+          }
+        }
+      }
+    }
+
+    .natural-rhythm {
+      .cycles {
+        list-style: none;
+        padding: 0;
+        margin: 1.5rem 0;
+
+        li {
+          padding: 0.5rem 0;
+          font-size: 0.9rem;
+          color: var(--muted-color);
+
+          &::before {
+            content: "—";
+            margin-right: 0.75rem;
+            opacity: 0.4;
+          }
+        }
+      }
+    }
+
+    .history {
+      .note {
+        font-style: italic;
+        color: var(--muted-color);
+        font-size: 0.9rem;
+      }
+    }
+
+    .zodiac p {
+      color: var(--muted-color);
+    }
+
+    .closing {
+      margin-top: 4rem;
+      padding-top: 2rem;
+      text-align: center;
+
+      p {
+        font-size: 0.9rem;
+        color: var(--muted-color);
+        font-style: italic;
+        line-height: 2;
+      }
+    }
+  }
+
+  // Dark mode subtle adjustments
+  &.dark {
+    .info-content {
+      .info-header h1 {
+        opacity: 0.9;
+      }
+    }
+  }
+
+  @media (max-width: 640px) {
+    padding: 2rem 1.5rem;
+
+    .info-content {
+      .info-header h1 {
+        font-size: 1.5rem;
+      }
+
+      .the-solution .solution-points {
+        flex-direction: column;
+        gap: 1.5rem;
+      }
+    }
+  }
+}

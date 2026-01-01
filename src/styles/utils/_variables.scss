@@ -1,0 +1,44 @@
+// Colors - Light Mode (CSS Variables)
+$background-light: #ffffff;
+$foreground-light: #171717;
+$border-color-light: #e0e0e0;
+$muted-color-light: #666666;
+
+// Colors - Dark Mode
+$background-dark: #0a0a0a;
+$foreground-dark: #ededed;
+$border-color-dark: #333333;
+$muted-color-dark: #999999;
+
+// Accent
+$accent-color: #0070f3;
+
+// Zodiac Colors
+$zodiac-aries: #e53935;
+$zodiac-taurus: #43a047;
+$zodiac-gemini: #fdd835;
+$zodiac-cancer: #90a4ae;
+$zodiac-leo: #ff9800;
+$zodiac-virgo: #8d6e63;
+$zodiac-libra: #ec407a;
+$zodiac-scorpio: #7b1fa2;
+$zodiac-ophiuchus: #4a148c; // Deep purple for the serpent bearer
+$zodiac-sagittarius: #5c6bc0;
+$zodiac-capricorn: #455a64;
+$zodiac-aquarius: #00bcd4;
+$zodiac-pisces: #26a69a;
+
+// Typography
+$font-family: "Geist", Arial, Helvetica, sans-serif;
+$font-family-mono: "Geist Mono", monospace;
+
+// Spacing
+$spacing-xs: 4px;
+$spacing-sm: 8px;
+$spacing-md: 16px;
+$spacing-lg: 24px;
+$spacing-xl: 32px;
+
+// Border
+$border-radius: 8px;
+$border-width: 1px;

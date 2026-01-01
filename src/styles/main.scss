@@ -1,0 +1,9 @@
+@use "utils/variables" as *;
+
+@use "base/reset";
+@use "base/globals";
+
+// Import component styles
+@use "components/header";
+@use "components/calendar";
+@use "components/calendar-info";
